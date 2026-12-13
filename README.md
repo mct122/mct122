@@ -50,19 +50,19 @@ Starting in December 2026, I'll be studying at CICCC in Vancouver, Canada.
 
 ## Projects
 
-> Source code coming soon.
+### [Estimate Manager](https://github.com/mct122/estimate-manager) — From creating estimates to printing them
+
+An app that manages projects, clients, line items, and order status in one flow, and prints them as A4 estimates. SQLite transactions prevent half-saved data, and the app is checked by 81 API tests and 16 UI checks, with CI on GitHub Actions.
+
+`TypeScript` `Next.js (App Router)` `React` `SQLite`
+
+> Source code for the projects below is coming soon.
 
 ### Clarity Code AI — A virtual company run by AI agents
 
 A "board meeting" system: when I (the CEO) give an instruction, AI agents playing the COO, CTO, CMO, and CFO discuss it in parallel and agree on a plan. Each department (secretary, PM, research, engineering, marketing, finance) has its own rules and skills for Claude Code, so AI staff can handle day-to-day work.
 
 `Python` `Claude API` `Multi-agent` `Claude Code` `TypeScript`
-
-### Estimate Manager — From creating estimates to printing them
-
-An app that manages projects, clients, line items, and order status in one flow, and prints them as A4 estimates. SQLite transactions prevent half-saved data, and the app is checked by 81 API tests and 16 UI checks.
-
-`TypeScript` `Next.js (App Router)` `React` `SQLite`
 
 ### IT Career Matching — Connecting IT employees with job seekers
 
