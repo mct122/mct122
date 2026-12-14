@@ -22,6 +22,10 @@ AI executives turn one instruction into a plan and AI staff do the work, with a 
 Turns a client email into a priced A4 quote. Every drafted line item shows the words in the email it came from.\
 [Live demo](https://estimate-manager-demo.vercel.app) · [Repo](https://github.com/mct122/estimate-manager)
 
+## Writing
+
+- [My job-matching score looked perfect on my test set. On 20 real postings it was worse than a coin flip.](https://dev.to/matt_cheegyuu/my-job-matching-score-looked-perfect-on-my-test-set-on-20-real-postings-it-was-worse-than-a-coin-34bb) (DEV) — what changed when I tested Overseas Dev Jobs on real postings
+
 ## Background
 
 - **Now:** lead 12 people (10 developers, 2 sales) delivering about 10 generative AI projects at once, each worth about CAD 180K (Claude / AWS Bedrock)
