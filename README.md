@@ -2,7 +2,7 @@
 
 **Tech PM & full-stack developer who works directly with clients. I lead a 12-person team at a generative AI startup, and I still design, write and review code myself.**
 
-<img src="assets/estimate-manager-ai-draft.webp" width="640" alt="Estimate Manager demo: a client email is pasted, one button drafts priced line items in Canadian dollars, and the quote total with GST appears before saving" />
+<img src="assets/overseas-dev-jobs-demo.webp" width="720" alt="Overseas Dev Jobs demo with fictional sample jobs: a list of developer jobs ranked by a 0 to 100 match score, then the Why this score? panel opens and shows the reasons and the score parts for skills, location, level and pay" />
 
 ## Featured Projects
 
@@ -11,7 +11,7 @@ Ranks live Vancouver developer job postings against a resume, with a 0–100 sco
 [Live demo](https://overseas-dev-jobs.vercel.app) · [Repo](https://github.com/mct122/overseas-dev-jobs)
 
 ### [AI Virtual Company](https://github.com/mct122/ai-virtual-company)
-AI executives turn one instruction into a plan and AI staff do the work, with a human signing off on anything risky.\
+AI executives turn one instruction into a plan and AI staff do the work, with a human signing off on anything risky. Model labels, code calculates: 80% on 56 unseen expenses; close-to-budget calls are flagged for human review.\
 [Live demo](https://ai-virtual-company-kappa.vercel.app) · [Repo](https://github.com/mct122/ai-virtual-company)
 
 ### [Estimate Manager](https://github.com/mct122/estimate-manager)
