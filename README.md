@@ -10,19 +10,20 @@
 **Who it helps:** a developer job-hunting in Canada in a second language (built for my own move to Vancouver).
 **What it improves:** live postings from 11 Vancouver companies' public job boards (no scraping, free tiers only) are scored against a profile with the breakdown shown (skills 55 · location 15 · level 15 · pay 15), and pay is compared with Job Bank BC salary data. "Would I apply?" labels check how well the ranking agrees with my own judgement.
 ▶ [Live demo](https://overseas-dev-jobs.vercel.app) (demo mode, fictional jobs) · EN / 日本語
+**CI:** lint, type check, unit tests with coverage, demo build, end-to-end tests in Chrome.
 `TypeScript` `Next.js` `React` `Vitest` `Playwright` `Open data`
 
 ### 🤖 [AI Virtual Company](https://github.com/mct122/ai-virtual-company) — a company run by AI agents
 **Who it helps:** a solo founder or small team that wants routine back-office work (planning, research, drafts, reviews) handled by AI staff, with a human signing off.
 **What it improves:** one instruction typed as "CEO" turns into a reviewed plan: COO / CTO / CMO / CFO agents answer in parallel, so no single view anchors the decision, and each department follows its own written rules and skills.
-**How it's checked:** a written test plan and report; testing found and fixed 43 defects before release. CI runs the Python tests, the UI unit and integration tests, and the browser system, accessibility and security tests on every push.
+**How it's checked:** a written test plan and report, with every defect found in testing recorded. **CI:** Python tests with a coverage gate and a dependency audit; UI lint, type check, unit and API tests with coverage gates, demo build, and end-to-end, accessibility and security tests in Chrome.
 ▶ [Live demo](https://ai-virtual-company-kappa.vercel.app) (demo mode, fictional data, no AI calls) — start with the board-meeting replay
 `Python` `Claude API` `Multi-agent` `Next.js` `Claude Code`
 
 ### 🧾 [Estimate Manager](https://github.com/mct122/estimate-manager) — from client email to printed A4 quote
 **Who it helps:** a small agency or freelancer who still builds quotes by hand in spreadsheets.
 **What it improves:** projects, clients, line items and order status live in one flow, and an AI draft turns a client email into estimate line items (a human reviews before saving). SQLite transactions prevent half-saved quotes.
-**How it's checked:** CI runs the type check, 172 unit and integration tests (97.8% line coverage, 90% gate) and the production build on every push. The 44 system tests in Chrome and Edge, including accessibility, security and performance, run locally (`npm run test:browser`) and are recorded in the test report.
+**How it's checked:** a written test plan and report. **CI:** type check, unit and integration tests with a coverage gate, production build, and system tests in Chrome and Edge.
 ▶ [Live demo](https://estimate-manager-demo.vercel.app) (demo mode, no API key)
 `TypeScript` `Next.js (App Router)` `React` `SQLite` `Claude API`
 
