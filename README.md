@@ -6,6 +6,12 @@
 
 ## Featured Projects
 
+### 🌏 [Overseas Dev Jobs](https://github.com/mct122/overseas-dev-jobs) — Vancouver dev jobs, ranked against my resume
+Pulls live postings from 11 Vancouver companies' public job boards (no scraping, free tiers only), scores each one against my profile (skills 55 · location 15 · level 15 · pay 15, with the breakdown shown) and compares pay with Job Bank BC salary data. "Would I apply?" labels check how well the ranking agrees with my own judgement.
+**Why it matters:** the job I'm targeting (Forward Deployed / Solutions) is exactly this: messy real-world data → a clear, explainable recommendation.
+▶ [Live demo](https://overseas-dev-jobs.vercel.app) (demo mode, fictional jobs) · EN / 日本語
+`TypeScript` `Next.js` `React` `Vitest` `Playwright` `Open data`
+
 ### 🤖 [AI Virtual Company](https://github.com/mct122/ai-virtual-company) — a company run by AI agents
 I type an instruction as "CEO"; COO / CTO / CMO / CFO agents debate it in parallel and return one plan. Each department has its own Claude Code rules and skills, so AI staff can run day-to-day work.
 **Why it matters:** the same pattern I use with clients: turn a vague business ask into roles, rules and a reviewable output.
@@ -13,13 +19,10 @@ I type an instruction as "CEO"; COO / CTO / CMO / CFO agents debate it in parall
 `Python` `Claude API` `Multi-agent` `Next.js` `Claude Code`
 
 ### 🧾 [Estimate Manager](https://github.com/mct122/estimate-manager) — from client email to printed A4 quote
-Projects, clients, line items and order status in one flow, plus an AI draft that turns a client email into estimate line items with Claude (the human reviews before saving). SQLite transactions prevent half-saved data; 114 API tests (95.7% server line coverage) and 16 browser checks run in CI.
+Projects, clients, line items and order status in one flow, plus an AI draft that turns a client email into estimate line items with Claude (the human reviews before saving). SQLite transactions prevent half-saved data; 172 tests (97.8% coverage) plus browser, accessibility and security checks run in CI.
 **Why it matters:** shows how I take a real sales pain → requirements → design → tests.
 ▶ [Live demo](https://estimate-manager-demo.vercel.app) (demo mode, no API key)
 `TypeScript` `Next.js (App Router)` `React` `SQLite` `Claude API`
-
-### 🌏 Overseas Dev Jobs — *coming soon*
-A tool that collects overseas developer job posts, translates them, matches them to your skills and shows salary ranges. Being built in public next.
 
 ---
 
