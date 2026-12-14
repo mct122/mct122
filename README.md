@@ -11,19 +11,24 @@ Studying at CICCC in Vancouver from December 2026 · Open to Forward Deployed / 
 ## Featured Projects
 
 ### 🤖 [AI Virtual Company](https://github.com/mct122/ai-virtual-company) — a company run by AI agents
-I type an instruction as "CEO"; COO / CTO / CMO / CFO agents debate it in parallel and return one plan. Each department has its own Claude Code rules and skills, so AI staff can run day-to-day work.
-**Why it matters:** the same pattern I use with clients: turn a vague business ask into roles, rules and a reviewable output.
-▶ [Live demo](https://ai-virtual-company-kappa.vercel.app) (demo mode, fictional data)
+**Who it helps:** a solo founder or small team that wants routine back-office work (planning, research, drafts, reviews) handled by AI staff, with a human signing off.
+**What it improves:** one instruction typed as "CEO" turns into a reviewed plan: COO / CTO / CMO / CFO agents answer in parallel, so no single view anchors the decision, and each department follows its own written rules and skills.
+**How it's checked:** a written test plan and report; testing found and fixed 41 defects before release, and CI runs the Python and UI suites on every push.
+▶ [Live demo](https://ai-virtual-company-kappa.vercel.app) (demo mode, fictional data, no AI calls) — start with the board-meeting replay
 `Python` `Claude API` `Multi-agent` `Next.js` `Claude Code`
 
 ### 🧾 [Estimate Manager](https://github.com/mct122/estimate-manager) — from client email to printed A4 quote
-Projects, clients, line items and order status in one flow, plus an AI draft that turns a client email into estimate line items with Claude (the human reviews before saving). SQLite transactions prevent half-saved data; 114 API tests (95.7% server line coverage) and 16 browser checks run in CI.
-**Why it matters:** shows how I take a real sales pain → requirements → design → tests.
+**Who it helps:** a small agency or freelancer who still builds quotes by hand in spreadsheets.
+**What it improves:** projects, clients, line items and order status live in one flow, and an AI draft turns a client email into estimate line items (a human reviews before saving). SQLite transactions prevent half-saved quotes.
+**How it's checked:** 172 unit and integration tests (97.8% line coverage) and 44 system tests in Chrome and Edge, including accessibility, security and performance; CI gates coverage at 90%.
 ▶ [Live demo](https://estimate-manager-demo.vercel.app) (demo mode, no API key)
 `TypeScript` `Next.js (App Router)` `React` `SQLite` `Claude API`
 
-### 🌏 Overseas Dev Jobs — *coming soon*
-A tool that collects overseas developer job posts, translates them, matches them to your skills and shows salary ranges. Being built in public next.
+### 🌏 Overseas Dev Jobs — job search for developers moving to Vancouver
+**Who it helps:** a developer job-hunting in Canada in a second language (built for my own move to Vancouver).
+**What it improves:** postings from Vancouver tech companies' public job boards are ranked against a resume with an explainable 0–100 match score, missing skills are listed, the salary is compared with BC government data, and applications are tracked. English / 日本語.
+▶ [Live demo](https://overseas-dev-jobs.vercel.app)
+`TypeScript` `Next.js` `Claude API`
 
 ---
 
