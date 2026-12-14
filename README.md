@@ -1,6 +1,25 @@
 # Hi, I'm Matt 👋
 
-**A PM who codes. I lead a 12-person dev team at a generative AI startup, and I still write and review code myself.**
+**Tech PM & full-stack developer who works directly with clients. I lead a 12-person team at a generative AI startup, and I still design, write and review code myself.**
+
+---
+
+## Featured Projects
+
+### 🤖 [AI Virtual Company](https://github.com/mct122/ai-virtual-company) — a company run by AI agents
+I type an instruction as "CEO"; COO / CTO / CMO / CFO agents debate it in parallel and return one plan. Each department has its own Claude Code rules and skills, so AI staff can run day-to-day work.
+**Why it matters:** the same pattern I use with clients: turn a vague business ask into roles, rules and a reviewable output.
+▶ [Live demo](https://ai-virtual-company-kappa.vercel.app) (demo mode, fictional data)
+`Python` `Claude API` `Multi-agent` `Next.js` `Claude Code`
+
+### 🧾 [Estimate Manager](https://github.com/mct122/estimate-manager) — from client email to printed A4 quote
+Projects, clients, line items and order status in one flow, plus an AI draft that turns a client email into estimate line items with Claude (the human reviews before saving). SQLite transactions prevent half-saved data; 114 API tests (95.7% server line coverage) and 16 browser checks run in CI.
+**Why it matters:** shows how I take a real sales pain → requirements → design → tests.
+▶ [Live demo](https://estimate-manager-demo.vercel.app) (demo mode, no API key)
+`TypeScript` `Next.js (App Router)` `React` `SQLite` `Claude API`
+
+### 🌏 Overseas Dev Jobs — *coming soon*
+A tool that collects overseas developer job posts, translates them, matches them to your skills and shows salary ranges. Being built in public next.
 
 ---
 
@@ -8,7 +27,7 @@
 
 | Number | What |
 |---|---|
-| **12 people × ~10 projects** | Lead a 12-person team (10 engineers, 2 sales) delivering about 10 generative AI projects at once, each worth about CAD 180K |
+| **12 people × ~10 projects** | Lead a 12-person team (10 developers, 2 sales) delivering about 10 generative AI projects at once, each worth about CAD 180K |
 | **CAD 2.6M+ / year** | Built a 20-person sales and operations division from scratch, owning P&L and KPIs, with over CAD 2.6M in annual revenue |
 | **CAD 60K / month** | My best month of individual sales as an IT consultant. Helped clients grow their monthly revenue by up to 40% |
 | **−50% task time** | Cut a manual task by about half with a reusable Java tool that extracts service lists by company ID |
@@ -18,8 +37,8 @@
 
 ## About
 
-I started my career in sales, led a 20-person team as head of sales and PM, then moved into software engineering.
-After three years of building business systems for finance, government, and distribution, I now work at a generative AI startup as a hands-on PM and full-stack engineer, leading the dev team.
+I started my career in sales, led a 20-person team as head of sales and PM, then moved into software development.
+After three years of building business systems for finance, government, and distribution, I now work at a generative AI startup as a hands-on PM and full-stack developer, leading the dev team.
 I connect clients and engineers: I use what I learned in sales to find out what people really need, and I can design, build, and review the system myself.
 
 ---
@@ -38,43 +57,12 @@ I connect clients and engineers: I use what I learned in sales to find out what 
 
 | Period | Role |
 |---|---|
-| 2026 – | **PM and full-stack engineer**, generative AI startup. Leading a 12-person dev team |
-| 2025 – 2026 | **Full-stack engineer**, insurance portal renewal. Built the payment collection feature from design through integration testing (Java / Spring / React) |
-| 2024 – 2025 | **Full-stack engineer**, government web platform that moves administrative procedures online (Java / Spring / React / AWS) |
-| 2023 – 2024 | **Engineer**, shared EDI platform for food wholesale and retail. Worked on it from requirements to operations (Java / Shell / PostgreSQL) |
+| 2026 – | **PM and full-stack developer**, generative AI startup. Leading a 12-person dev team |
+| 2025 – 2026 | **Full-stack developer**, insurance portal renewal. Built the payment collection feature from design through integration testing (Java / Spring / React) |
+| 2024 – 2025 | **Full-stack developer**, government web platform that moves administrative procedures online (Java / Spring / React / AWS) |
+| 2023 – 2024 | **Developer**, shared EDI platform for food wholesale and retail. Worked on it from requirements to operations (Java / Shell / PostgreSQL) |
 | 2020 – 2022 | **Head of sales and PM**. Built a 20-person sales and operations division with over CAD 2.6M in annual revenue |
 | 2019 – 2020 | **IT consultant**. CRM rollouts with the LINE API and consultative sales; best month of CAD 60K in individual sales |
-
----
-
-## Projects
-
-### [Estimate Manager](https://github.com/mct122/estimate-manager) — From creating estimates to printing them
-
-An app that manages projects, clients, line items, and order status in one flow, and prints them as A4 estimates. SQLite transactions prevent half-saved data, and the app is checked by 81 API tests and 16 UI checks, with CI on GitHub Actions.
-
-`TypeScript` `Next.js (App Router)` `React` `SQLite`
-
-> Source code for the projects below is coming soon.
-
-### Clarity Code AI — A virtual company run by AI agents
-
-A "board meeting" system: when I (the CEO) give an instruction, AI agents playing the COO, CTO, CMO, and CFO discuss it in parallel and agree on a plan. Each department (secretary, PM, research, engineering, marketing, finance) has its own rules and skills for Claude Code, so AI staff can handle day-to-day work.
-
-`Python` `Claude API` `Multi-agent` `Claude Code` `TypeScript`
-
-### IT Career Matching — Connecting IT employees with job seekers
-
-An MVP that lets people working at IT companies (mentors) connect directly with people who want to join the industry (mentees) for casual chats and career advice. It includes search by role and tech stack, chat requests, messaging, and Stripe subscription billing.
-
-`TypeScript` `Next.js` `NextAuth.js` `Prisma` `PostgreSQL` `Stripe`
-
----
-
-## Links
-
-- X: [@matt_cheegyuu](https://x.com/matt_cheegyuu)
-- Portfolio site: Coming soon
 
 ---
 
