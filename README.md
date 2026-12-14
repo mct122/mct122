@@ -1,4 +1,4 @@
-# Hi, I'm Matt 👋
+# Matt
 
 **Tech PM & full-stack developer who works directly with clients. I lead a 12-person team at a generative AI startup, and I still design, write and review code myself.**
 
@@ -12,19 +12,19 @@ Studying at CICCC in Vancouver from December 2026 · Open to Forward Deployed / 
 
 ## Featured Projects
 
-### 🌏 [Overseas Dev Jobs](https://github.com/mct122/overseas-dev-jobs)
+### [Overseas Dev Jobs](https://github.com/mct122/overseas-dev-jobs)
 Ranks live Vancouver developer job postings against a resume, with a 0–100 score and the breakdown behind it.\
 For developers job-hunting in Canada in a second language (built for my own move to Vancouver).\
 **Proof:** on 20 real postings I labelled apply / skip, it agreed with my label on 15/20 at the apply line before tuning, and 17/20 after tuning (tuned on the same 20).\
 ▶ [Live demo](https://overseas-dev-jobs.vercel.app) · [Repo](https://github.com/mct122/overseas-dev-jobs) · [README for details](https://github.com/mct122/overseas-dev-jobs#readme)
 
-### 🤖 [AI Virtual Company](https://github.com/mct122/ai-virtual-company)
+### [AI Virtual Company](https://github.com/mct122/ai-virtual-company)
 A company run by AI agents: a board of AI executives turns one instruction into a plan, and AI staff do the work, with a human signing off on anything risky.\
 For solo founders and small teams who want routine back-office work handled with a person still in control.\
 **Proof:** "model labels, code calculates": on the same fictional expense set, expenses missing from the finance report went from 2 to 0 (free local model, not Claude).\
 ▶ [Live demo](https://ai-virtual-company-kappa.vercel.app) · [Repo](https://github.com/mct122/ai-virtual-company) · [README for details](https://github.com/mct122/ai-virtual-company#readme)
 
-### 🧾 [Estimate Manager](https://github.com/mct122/estimate-manager)
+### [Estimate Manager](https://github.com/mct122/estimate-manager)
 Turns a client email into a priced, printable A4 quote, with projects, clients and order status in one flow.\
 For small agencies and freelancers who still build quotes by hand in spreadsheets.\
 **Proof:** every drafted line item shows the words in the email it came from.\
