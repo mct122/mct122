@@ -1,6 +1,6 @@
 # Matt
 
-**Tech PM & full-stack developer who works directly with clients. I lead a 12-person team at a generative AI startup, and I still design, write and review code myself.**
+**Engineer (Full-stack / PM) who works directly with clients. I plan and run projects, and when I build, I design, write and review the code myself.**
 
 <img src="assets/overseas-dev-jobs-demo.webp" width="720" alt="Overseas Dev Jobs demo with fictional sample jobs: a list of developer jobs ranked by a 0 to 100 match score, then the Why this score? panel opens and shows the reasons and the score parts for skills, location, level and pay" />
 
@@ -24,7 +24,7 @@ Turns a client email into a priced A4 quote. Every drafted line item shows the w
 
 ## Background
 
-- **Now:** lead 12 people (10 developers, 2 sales) delivering about 10 generative AI projects at once, each worth about CAD 180K (Claude / AWS Bedrock)
+- **Now:** freelance; the work depends on the client project, usually as PM and, when I build, as a full-stack developer (Claude / AWS Bedrock)
 - **2023–2026:** full-stack developer on a government web platform, an insurance portal and a food-industry EDI system (Java / Spring / React / AWS)
 - **2019–2022:** IT consultant, then head of sales; built a 20-person division with over CAD 2.6M in annual revenue
 
