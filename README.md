@@ -2,6 +2,8 @@
 
 **Engineer (Full-stack / PM) who works directly with clients. I plan and run projects, and when I build, I design, write and review the code myself.**
 
+Open to Forward Deployed / Solutions / AI Developer roles in Canada
+
 <img src="assets/overseas-dev-jobs-demo.webp" width="720" alt="Overseas Dev Jobs demo with fictional sample jobs: a list of developer jobs ranked by a 0 to 100 match score, then the Why this score? panel opens and shows the reasons and the score parts for skills, location, level and pay" />
 
 ## Featured Projects
