@@ -24,7 +24,7 @@ Turns a client email into a priced A4 quote. Every drafted line item shows the w
 
 ## Background
 
-- **Now:** freelance; the work depends on the client project, usually as PM and, when I build, as a full-stack developer (Claude / AWS Bedrock)
+- **Now:** Engineer (Full-stack / PM): PM on client projects and, when I build, full-stack developer (Claude / AWS Bedrock)
 - **2023–2026:** full-stack developer on a government web platform, an insurance portal and a food-industry EDI system (Java / Spring / React / AWS)
 - **2019–2022:** IT consultant, then head of sales; built a 20-person division with over CAD 2.6M in annual revenue
 
