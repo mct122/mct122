@@ -4,13 +4,13 @@
 
 Open to Forward Deployed / Solutions / AI Developer roles in Canada
 
-<img src="assets/overseas-dev-jobs-demo.webp" width="720" alt="Overseas Dev Jobs demo with fictional sample jobs: a list of developer jobs ranked by a 0 to 100 match score, then the Why this score? panel opens and shows the reasons and the score parts for skills, location, level and pay" />
-
 ## Featured Projects
 
 ### [Overseas Dev Jobs](https://github.com/mct122/overseas-dev-jobs)
 Ranks live Vancouver developer job postings against a resume, with a 0–100 score and the breakdown behind it. On 20 real postings I labelled apply / skip, it matched my call on 15 before tuning.\
 [Live demo](https://overseas-dev-jobs.vercel.app) · [Repo](https://github.com/mct122/overseas-dev-jobs)
+
+<img src="assets/overseas-dev-jobs-demo.webp" width="720" alt="Overseas Dev Jobs demo with fictional sample jobs: a list of developer jobs ranked by a 0 to 100 match score, then the Why this score? panel opens and shows the reasons and the score parts for skills, location, level and pay" />
 
 ### [AI Virtual Company](https://github.com/mct122/ai-virtual-company)
 AI executives turn one instruction into a plan and AI staff do the work, with a human signing off on anything risky. Model labels, code calculates: 80% on 56 unseen expenses; close-to-budget calls are flagged for human review.\
