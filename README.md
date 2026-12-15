@@ -16,9 +16,13 @@ Ranks live Vancouver developer job postings against a resume, with a 0–100 sco
 AI executives turn one instruction into a plan and AI staff do the work, with a human signing off on anything risky. Model labels, code calculates: 80% on 56 unseen expenses; close-to-budget calls are flagged for human review.\
 [Live demo](https://ai-virtual-company-kappa.vercel.app) · [Repo](https://github.com/mct122/ai-virtual-company)
 
+<img src="assets/ai-virtual-company-demo.webp" width="720" alt="AI Virtual Company demo with fictional data, sped up: from the Start here page, a recorded board meeting replays as the CTO, CMO and CFO write their answers in parallel and the COO merges them into a final plan, then the maple-bakery project channel opens with the PM delegating work to the team" />
+
 ### [Estimate Manager](https://github.com/mct122/estimate-manager)
 Turns a client email into a priced A4 quote. Every drafted line item shows the words in the email it came from.\
 [Live demo](https://estimate-manager-demo.vercel.app) · [Repo](https://github.com/mct122/estimate-manager)
+
+<img src="assets/estimate-manager-demo.webp" width="720" alt="Estimate Manager demo with a fictional client email: the sample request is drafted into seven priced line items, a drafted row and a phrase in the email light up each other to show where the row came from, then the form scrolls to the line items and the CA$ total" />
 
 ## Writing
 
